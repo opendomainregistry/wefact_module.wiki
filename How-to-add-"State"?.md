@@ -16,4 +16,7 @@ What are recommended settings?
 - [x] client
 - [x] domain contact
 
+**Order form**
+- [x] show fields in order form
+
 Please, be very careful with "Field code" or value might not be picked up by our module
