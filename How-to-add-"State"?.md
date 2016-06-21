@@ -13,6 +13,6 @@ What are recommended settings?
 *Type:* "Input field"
 
 **Use for**  
-[x] domain contact
+- [x] domain contact
 
 Please, be very careful with "Field code" or value might not be picked up by our module
